@@ -13,16 +13,16 @@ Tabula è una soluzione software innovativa progettata per semplificare e miglio
 
 **Configurazione le notifiche:** Per essere notificato sulla risoluzione di problemi o aggiornamenti dovrai seguire il progetto. Di seguito lo step per aggiungere il progetto alla tua watchlist:
 1. Vai sulla repository di Tabula --> [Tabula repository](https://github.com/sinapsi-srl/tabula/tree/main) 
-2. clicca sull'icona "watch" in alto a destra <img width="130" alt="image" src="https://github.com/sinapsi-srl/tabula/assets/137302092/8ddf3ad8-af0a-493b-a997-043dc6796314">
+2. Seleziona l'icona "watch" in alto a destra <img width="130" alt="image" src="https://github.com/sinapsi-srl/tabula/assets/137302092/8ddf3ad8-af0a-493b-a997-043dc6796314">
 3. Seleziona "all activities" per essere notificato su tutti gli aggiornamenti
 
 Segui la guida completa al seguente link per personalizzare le impostazioni di notifica: [About notification](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications)
 
-**Demo Tabula: ** Puoi accedere alla demo dell'utlima versione di tabula attraverso il seguente link: [Tabula v 0.2](https://sinapsi-srl.github.io/reports/2022-pilot-base-civilistico/html/index.html)
+**Demo Tabula:** Puoi accedere alla demo dell'utlima versione di tabula attraverso il seguente link: [Tabula v 0.2](https://sinapsi-srl.github.io/reports/2022-pilot-base-civilistico/html/index.html)
 
-**Presentazione Tabula: ** Puoi scaricare e condividere l'ultima versione della presentazione di Tabula utilizzando il seguente link:[Sales kit](https://sinapsi-srl.github.io/tabula/ppt/Tabula_saleskit.pdf)
+**Presentazione Tabula:** Puoi scaricare e condividere l'ultima versione della presentazione di Tabula utilizzando il seguente link:[Sales kit](https://sinapsi-srl.github.io/tabula/ppt/Tabula_saleskit.pdf)
 
-**Documentazione guida segnalazione issues e feedback **: Abbiamo realizzato una guida dettagliata per lasciare feedback, segnalare bug o suggerire nuove funzionalità. Di seguito il link: [Readme - Guida segnalazione issues](https://github.com/sinapsi-srl/tabula/blob/main/README.md)
+**Documentazione guida segnalazione issues e feedback:** Abbiamo realizzato una guida dettagliata per lasciare feedback, segnalare bug o suggerire nuove funzionalità. Di seguito il link: [Readme - Guida segnalazione issues](https://github.com/sinapsi-srl/tabula/blob/main/README.md)
 
 
 
