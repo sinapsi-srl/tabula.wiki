@@ -13,7 +13,7 @@ Tabula è una soluzione software innovativa progettata per semplificare e miglio
 
 **Configurazione le notifiche:** Per essere notificato sulla risoluzione di problemi o aggiornamenti dovrai seguire il progetto. Di seguito lo step per aggiungere il progetto alla tua watchlist:
 1. Vai sulla repository di Tabula --> [Tabula repository](https://github.com/sinapsi-srl/tabula/tree/main) 
-2. Seleziona l'icona "watch" in alto a destra <img width="130" alt="image" src="https://github.com/sinapsi-srl/tabula/assets/137302092/8ddf3ad8-af0a-493b-a997-043dc6796314">
+2. Seleziona l'icona <img width="130" alt="image" src="https://github.com/sinapsi-srl/tabula/assets/137302092/8ddf3ad8-af0a-493b-a997-043dc6796314"> in alto a destra 
 3. Seleziona "all activities" per essere notificato su tutti gli aggiornamenti
 
 Segui la guida completa al seguente link per personalizzare le impostazioni di notifica: [About notification](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications)
