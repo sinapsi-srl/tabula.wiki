@@ -9,7 +9,7 @@ Tabula è una soluzione software innovativa progettata per semplificare e miglio
 
 # Requisiti  
 
-**Creazione account Github:** Per poter condividere feedback dovrai prima creare un account github. Segui le istruzioni a questo link per creare un account Github: [Getting started with Github](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github)
+**Creazione account Github:** Per poter condividere feedback dovrai prima creare un account github. Segui le istruzioni a questo link per creare un account Github: [Get started](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github)
 
 
 
