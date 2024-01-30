@@ -26,7 +26,7 @@ Puoi accedere alla demo dell'utlima versione di tabula attraverso il seguente li
 ## Presentazione Tabula
 Puoi scaricare e condividere l'ultima versione della presentazione di Tabula utilizzando il seguente link: [Sales kit](https://sinapsi-srl.github.io/tabula/ppt/Tabula_saleskit.pdf)
 
-## Documentazione guida segnalazione issues e feedback 
+## Segnalazione Issues e feedback 
 Abbiamo realizzato una guida dettagliata per lasciare feedback, segnalare bug o suggerire nuove funzionalità. Di seguito il link: [Readme - Guida segnalazione issues](https://github.com/sinapsi-srl/tabula/blob/main/README.md)
 
 
