@@ -18,7 +18,7 @@ Tabula è una soluzione software innovativa progettata per semplificare e miglio
 
 >Segui la guida completa al seguente link per personalizzare le impostazioni di notifica: [About notification](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications)
 
-* **Demo Tabula:** Puoi accedere alla demo dell'utlima versione di tabula attraverso il seguente link: [Tabula v 0.2](https://sinapsi-srl.github.io/reports/2022-pilot-base-civilistico/html/index.html)
+* **Demo Tabula:** Puoi accedere alla demo dell'utlima versione di tabula attraverso il seguente link: [Tabula v0.2](https://sinapsi-srl.github.io/reports/2022-pilot-base-civilistico/html/index.html)
 
 * **Presentazione Tabula:** Puoi scaricare e condividere l'ultima versione della presentazione di Tabula utilizzando il seguente link:[Sales kit](https://sinapsi-srl.github.io/tabula/ppt/Tabula_saleskit.pdf)
 
