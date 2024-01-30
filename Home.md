@@ -11,6 +11,13 @@ Tabula è una soluzione software innovativa progettata per semplificare e miglio
 
 **Creazione account Github:** Per poter condividere feedback dovrai prima creare un account github. Segui le istruzioni a questo link per creare un account Github: [Get started](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github)
 
+**Configurazione le notifiche :** Per essere notificato sulla risoluzione di problemi o aggiornamenti dovrai seguire il progetto. Di seguito lo step per aggiungere il progetto alla tua watchlist:
+1. Vai sulla repository di Tabula --> [Tabula repository](https://github.com/sinapsi-srl/tabula/tree/main) 
+2. clicca sull'icona "watch" in alto a destra <img width="130" alt="image" src="https://github.com/sinapsi-srl/tabula/assets/137302092/8ddf3ad8-af0a-493b-a997-043dc6796314">
+3. Seleziona "all activities" per essere notificato su tutti gli aggiornamenti
+
+Segui la guida completa al seguente link per personalizzare le impostazioni di notifica: [About notification](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications)
+
 
 
 
